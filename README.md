@@ -5,7 +5,7 @@
 <h1 align="center">PolarScanner</h1>
 
 <p align="center">
-  <strong>Driverless Windows 10/11 PC Checker &amp; Screenshare Scanner for FiveM Server Staff</strong>
+  <strong>Windows 10/11 PC Checker &amp; Screenshare Scanner for FiveM Server Staff</strong>
 </p>
 
 <p align="center">
@@ -19,9 +19,9 @@
 
 ## Overview
 
-**PolarScanner** is a one-shot, user-mode Windows forensic scanner built for FiveM roleplay servers, competitive leagues, and moderation teams.
+**PolarScanner** is a Windows forensic PC checker built for FiveM roleplay servers, competitive leagues, and moderation teams.
 
-Moderators generate a single-use 8-digit PIN in their dashboard, the player runs the portable Windows client without installing any kernel driver or background service, and the encrypted forensic report is delivered directly to the requesting team's private dashboard.
+Moderators generate a single-use 8-digit PIN in their dashboard, the player runs the portable Windows client, and the encrypted forensic report is delivered directly to the requesting team's private dashboard.
 
 ## Dashboard & Report Preview
 
@@ -44,7 +44,7 @@ Moderators generate a single-use 8-digit PIN in their dashboard, the player runs
 - **Process & Memory Analysis:** Inspects active FiveM processes, loaded modules, suspicious overlays, and injected code.
 - **Custom Detection Engine:** Supports custom YARA rules, custom string signatures, and custom JavaScript detection scripts (with shared team rules on Enterprise).
 - **Privacy Mode:** Redacts sensitive hostnames and local user paths during staff review or screen sharing.
-- **Zero Persistent Footprint:** Portable native Windows client — no installer, no kernel driver, and no background service.
+- **Portable Execution:** Runs on demand with no installation and exits automatically after uploading the report.
 
 ## Supported Platforms
 
